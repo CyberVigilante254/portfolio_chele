@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import './globals.css'
+import Cursor from '@/components/cursor'
 
 export const metadata: Metadata = {
   title: 'Portfolio — The Builder',
@@ -14,6 +15,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        <Cursor />
         {children}
       </body>
     </html>

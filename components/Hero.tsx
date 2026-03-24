@@ -51,7 +51,7 @@ export default function Hero() {
           className="font-syne font-extrabold leading-none tracking-tight"
           style={{ fontSize: 'clamp(3.5rem, 7vw, 6rem)' }}
         >
-          Builder.<br />
+          Collins.<br />
           <span style={{ color: 'var(--accent)' }}>Executor.</span>
         </motion.h1>
 
